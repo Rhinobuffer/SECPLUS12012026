@@ -1,0 +1,176 @@
+1. VMware Workstation
+	- Workstation Pro 17
+retiring version (7). november 17 released for version 8
+we are now aligned with Version 8
+
+Day 2
+Simulation of Attacks (red teaming ; not necessarily pentest)
+refresher only of monitoring tools
+
+- freshly install elastic search on VMWare
+
+Edit VM Settings
+Network Adapter NAT
+Ctrl+Alt to move mouse
+
+ip addr
+IP Elastic
+208.8.8.133
+
+systemctl restart elasticsearch.service
+
+command for admin privilege
+ sudo su
+
+metasploit
+ msfconsole
+
+
+Brute Forcing
+
+to check status of 
+ sudo systemctl status ssh 
+
+to go to next line
+ ctrl+c
+
+to check if can log event
+ sudo systemctl status rsyslog 
+
+
+configure yml
+ sudo nano /etc/filebeat/filebeat.yml
+
+enabled:true
+
+paths:
+- /var/log/*.log
+- /var/log/secure
+- /var/log fail2bank.log
+
+
+ sudo systemctl restart filebeat
+
+
+
+
+
+Back to Kali Pentest Brute Force using msf6
+ search ssh_login
+ use 0
+ show options
+ set rhosts 208.8.8.133
+ set user_file /home/kali/Desktop/Gerard11
+ set pass_file /home/kali/Desktop/Pass
+ set stop_on_success true
+ set verbose true
+ show options
+ exploit
+
+
+SecureCRT
+ sudo dnf -y install fail2ban
+ sudo systemctl enable --now fail2ban
+ fail2ban-client status
+ fail2ban-client status sshd
+ sudo nano /etc/fail2ban/jail.local	
+
+inside sudo nano
+ [sshd]
+
+ enabled = true
+ port = ssh
+ logpath = /var/log/secure
+ maxretry = 5
+ bantime = 300
+ findtime = 60
+ action = firewallcmd-allports
+
+ctrl+s
+ctrl+x to get out of sudo nano
+
+ sudo systemctl restart fail2ban
+
+
+
+Go back to ElasticSearch
+
+ fail2ban-client status sshd
+
+ sudo fail2ban-client set sshd unbanip 208.8.8.133
+
+
+--- Which ports should be left open? what are the important ports? 
+--- OWASP (is this a tool? protocol?)
+
+
+
+192.168.101.206
+
+Honeypot Decoy
+ cd /home/kali/pentbox-1.8
+
+
+https://codeshare.io/Secplus line 33
+
+
+Testing Engine VCE
+
+
+
+================
+
+Git Clone 
+
+
+Domain Name
+Services that provides DNS
+	Hostinger
+Goal: create fake email and fake website
+how do we activate port 443?
+SSL secure socket layer
+
+
+Create a website via windows server
+
+
+Ctrl+Alt+Insert within VM to replace ctrl alt del
+
+run ncpa.cpl
+
+always change the background of your vm to easily identify
+
+
+powershell
+
+NS
+
+Security AI - SOAR - automate response and analysis SIEM EDR XDR Firewalls identity providers and threat intelligence feeds
+
+
+NSE4 NSE3
+
+Palo Alto
+Fortinet
+Solarwinds
+
+Exam SQL Concepts
+
+pop3 not realtime
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
