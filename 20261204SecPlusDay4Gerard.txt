@@ -1,0 +1,162 @@
+AI Security and Prompt Injection Log
+https://github.com/gabi-comm/Rivan-OWASP
+VS Code
+ollama 
+if installed, ollama serve, if not download online
+ollama is a platform that can run AI within your pc (local)
+ollama pull llama3.2
+npm run dev
+http://localhost:5173/
+
+Indirect and Direct Prompt Injection
+how is chatbot attacked? 
+provide malicious instructions / payloads on the review page 
+
+Retrieval-Augmented Generation (RAG)
+
+
+***PSE should have their own AI!!!
+
+
+key events / key logger
+
+pip install Pyinstaller
+conversion from py to exe file
+
+
+https://github.com/Gabi-comm/Ransomware-Simulation
+
+Ransomware
+Manual and Automated
+Manual (v1) you still have the privilege of rejecting the payment
+
+tryhackme and hackthebox for learning pentest and labs
+
+9600 serial
+
+
+
+
+F5 (first 5)
+hostname
+enable secret pass
+service password
+no logging console
+no ip domain-lookup
+
+ping dikit
+
+# - privilege mode
+
+dhcp server
+cli server
+
+dhcp exclude reserves the IP for other use
+
+static ips should be limited to impt crtical devices (those do not shutdown such as cameras)
+
+switchport mode access
+
+
+Jumpserver 
+192.168.102.100:4000
+Jumpserver: 192.168.102.100:4000
+ User: admin
+ Pass: C1sc0123
+
+
+
+
+
+
+!@COREBABA
+config t
+ip domain-name rivanit.com
+username admin privilege 15 secret pass
+username Gerar**************
+Semaphore: 192.168.102.100:3000
+ User: admin
+ Pass: C1sc0123
+
+Jumpserver: 192.168.102.100:4000
+ User: admin
+ Pass: C1sc0123
+
+Grafana: 192.168.102.100:5000
+ User: admin
+ Pass: C1sc0123
+ 
+ 
+**************
+!@NetOps-BRIDGED
+nmcli connection add \
+  type ethernet \
+  con-name BRIDGED \
+  ifname ens256 \
+  ipv4.method manual \
+  ipv4.addresses 10.m.1.100/24 \
+  autoconnect yes
+ip route add 0.0.0.0/0 via 10.11.11.113
+ip route add 10.0.0.0/8 via 10.m.1.4
+ip route add 200.0.0.0/24 via 10.m.1.4
+
+
+!@NetOps-Extra
+ip route add 208.8.8.1/32 via 10.11.11.113
+
+
+!@NetOps-Services
+systemctl start grafana-server
+
+
+**************
+!@Hosts - c:\windows\system32\drivers\etc
+208.8.8.100      pam.rivan.com
+192.168.102.100  pam.rivan.com
+200.0.0.11       pam.rivan11.com
+200.0.0.12       pam.rivan12.com
+200.0.0.21       pam.rivan21.com
+200.0.0.22       pam.rivan22.com
+200.0.0.31       pam.rivan31.com
+200.0.0.32       pam.rivan32.com
+200.0.0.41       pam.rivan41.com
+200.0.0.42       pam.rivan42.com
+200.0.0.51       pam.rivan51.com
+200.0.0.52       pam.rivan52.com
+200.0.0.61       pam.rivan61.com
+200.0.0.62       pam.rivan62.com
+200.0.0.71       pam.rivan71.com
+200.0.0.72       pam.rivan72.com
+200.0.0.81       pam.rivan81.com
+200.0.0.82       pam.rivan82.com
+200.0.0.91       pam.rivan91.com
+200.0.0.92       pam.rivan92.com
+200.0.0.13       pam.rivan13.comprivilege 15 secret pass
+crypto key generate rsa
+
+How many bits in the modulus [512]: 2048
+
+ip ssh version 2
+line vty 0 14
+login local
+transport input ssh
+end
+
+
+conf t
+aaa new-model
+username admin password pass
+radius-server host 10.11.1.8 key aaaaaaaa
+ip radius source vlan 1
+aaa authorization exec default group radius
+aaa authentication login default group radius local
+line vty 0 14
+login authentication default
+end
+
+shell:priv-lvl=15
+
+http://video.fortinet.com/?fgt_model=FGT60F&fgt_version=7.0.17&fgt_build=682&fgt_page=web_profile_newedit
+
+
+PearsonVue
