@@ -1,0 +1,311 @@
+WAZUHv2 (SIEM/XDR)
+Cisco (Syslogs)
+IR-ElasticSys (open source siem-like for network, syslog, netflow, cloud)
+SOAR and SIEM Alerts
+Cisco 4321 Edge Router
+
+?Jumpserver vs SecureCRT
+?ossec-agent
+!MITRE ATTACK
+
+WAZUHv2 (SIEM/XDR)
+	root
+	C1sc0123
+	systemctl stop firewalld
+	ip addr
+		208.8.8.42
+	go to cmd system, ping, nmap to check if ssh/https, browse in edge, pw is C1sc0123.. should launch wazuh (dashboard monitoring statuses and alerts)
+
+?recursion level 0
+C:\Users\Administrator\Desktop\Gerard11
+
+
+!@elastic
+root
+C1sc0123
+systemctl restart elasticsearch.service
+ip addr
+
+!@GUI elastic
+http://208.8.8.133:5601
+admin
+C1sc0123
+
+208.8.8.133
+
+!@f1k
+
+enable 
+conf t
+int g1
+no shut
+ip addr dhcp
+end
+sh ip int bri
+
+
+conf t
+logging on 
+logging host 208.8.8.133 transport udp port 9001
+logging trap informational
+end
+
+ping
+
+
+
+====
+
+http://192.168.102.133/orts/customer.pl
+
+
+chapters 4, 5, and 7
+implementing IAM
+
+page 65
+explain resiliency and site security concepts
+Data is King
+
+
+Veeam
+Rubrik
+Cohesity
+Backup Exec
+
+
+Chapter 7
+Goal. Protect your data in three locations
+- locally
+- cloud
+- somewhere else
+
+
+Task1: Set up your own local cloud storage. 
+oldway/boboway: plug in then E
+newway: storage pool > virtual drive > volumes 
+1000mb=1gb
+1000gb=1Tb
+1000tb=1Pb
+1000Pb=hexaB. 
+
+page 69
+RAID systems
+Task2: 
+Redundant Array of Independent Disks
+simpleVol
+spanned vol: garbage collector
+raid0: disk stripping / NCAP
+raid1: Windows and Linux OS
+raid5: SQL DB and Tables
+raid1+0=10
+
+new striped volume aka Raid0
+mirrored aka Raid1
+spanned: untraceable when damaged
+simple: 
+
+Task3
+Full vs Incremental vs Differential Backup
+
+Chapters 4 and 5
+AWS IAM vs Google IAM vs Azure EntraID
+
+
+http://192.168.102.133/orts/customer.pl
+
+rename-computer
+restart-computer
+
+
+
+conf t
+ username admin privilege 15 secret pass
+ aaa new-model
+ radius server WINRAD
+  address ipv4 10.m.1.8 auth-port 1812 acct-port 1813
+  key keykeymo
+  exit
+ aaa group server radius RADGROUP
+  server name WINRAD
+  exit
+ aaa authentication login default group RADGROUP local
+ aaa authorization exec default group RADGROUP local
+ line vty 0 14
+  login authentication default
+ end
+Arthur
+ip http authentication aaa
+
+page 33
+Biometric
+
+conf t
+ username admin privilege 15 secret pass
+ aaa new-model
+ radius server WINRAD
+  address ipv4 10.m.1.8 auth-port 1812 acct-port 1813
+  key keykeymo
+  exit
+ aaa group server radius RADGROUP
+  server name WINRAD
+  exit
+ aaa authentication login default group RADGROUP local
+ aaa authorization exec default group RADGROUP local
+ line vty 0 14
+  login authentication default
+ end
+Arthur
+ip http authentication aaa
+
+
+
+
+
+
+
+conf t
+ username admin privilege 15 secret pass
+ aaa new-model
+ radius server WINRAD
+  address ipv4 10.m.1.8 auth-port 1812 acct-port 1813
+  key keykeymo
+  exit
+ aaa group server radius RADGROUP
+  server name WINRAD
+  exit
+ aaa authentication login default group RADGROUP local
+ aaa authorization exec default group RADGROUP local
+ line vty 0 14
+  login authentication default
+ end
+Arthur
+ip http authentication aaa
+
+
+user
+global
+local
+
+
+Chapter 5
+Securing your infra
+
+best approach
+
+tomorrow we will all create our own malware
+
+driver
+network
+cmd
+usb
+storage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
